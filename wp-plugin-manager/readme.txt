@@ -4,7 +4,7 @@ Tags: plugin manager, disable plugins, disable plugins per page, conditional plu
 Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.5.0
+Stable tag: 1.5.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -213,6 +213,10 @@ The plugin is lightweight. Rules are checked once per page request, and plugins 
 It depends on your site and which plugins you disable. Disabling heavy plugins on pages that don't use them gives the biggest gain. Test your pages before and after with a speed tool such as PageSpeed Insights or GTmetrix.
 
 == Changelog ==
+= Version: 1.5.1 Date: 03 December 2026 =
+* Fixed: A few minor issues.
+* Tested: Compatibility with the latest version of WordPress.
+
 = Version: 1.5.0 Date: 03 November 2026 =
 * Added: Plugin Groups — create a group, set its frontend rules once and apply them to many plugins at a time. A plugin can be in several groups and keep its own rules too; it is disabled wherever any of them says so.
 * Added: Plugin Groups on multisite — create groups in Network Admin to apply them to every site, and each site can switch a network group on or off for itself.

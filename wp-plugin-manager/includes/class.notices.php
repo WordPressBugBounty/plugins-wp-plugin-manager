@@ -320,7 +320,12 @@ if ( ! class_exists( 'HTPM_Notice' ) ){
 
                 if ( isset( $notice['is_show'] ) && current_user_can( $notice['capability'] ) ) {
                     if ( true === $notice['is_show'] ) {
-                        if ( self::is_expired( $notice ) ) {
+                        if ( ! empty( $notice['global_group'] ) && class_exists( 'HT_Global_Notice' ) ) {
+                            // Cross-plugin banner: one render per page, shared dismissal state.
+                            if ( HT_Global_Notice::maybe_render( $notice ) ) {
+                                ++$notices_displayed_count;
+                            }
+                        } elseif ( self::is_expired( $notice ) ) {
                             self::html( $notice );
                             ++$notices_displayed_count;
                         }

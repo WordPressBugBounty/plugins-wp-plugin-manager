@@ -3,7 +3,7 @@
 * Plugin Name: WP Plugin Manager
 * Plugin URI: https://hasthemes.com/plugins/
 * Description: WP Plugin Manager is a WordPress plugin that allows you to disable plugins for certain pages, posts or URI conditions.
-* Version: 1.5.0
+* Version: 1.5.1
 * Author: HasThemes
 * Author URI: https://hasthemes.com/
 * Text Domain: wp-plugin-manager
@@ -15,7 +15,7 @@ defined( 'ABSPATH' ) or die();
 /**
  * Define path
  */
-define( 'HTPM_PLUGIN_VERSION', '1.5.0' );
+define( 'HTPM_PLUGIN_VERSION', '1.5.1' );
 define( 'HTPM_ROOT_PL', __FILE__ );
 define( 'HTPM_ROOT_URL', plugins_url('', HTPM_ROOT_PL) );
 define( 'HTPM_ROOT_DIR', dirname( HTPM_ROOT_PL ) );
@@ -190,6 +190,7 @@ class HTPM_Main {
         require_once HTPM_ROOT_DIR . '/includes/plugin-options-page.php';
         if(is_admin()){
             include_once( HTPM_ROOT_DIR . '/includes/class-diagnostic-data.php');
+            include_once( HTPM_ROOT_DIR . '/includes/class.global-notice.php');
             include_once( HTPM_ROOT_DIR . '/includes/class.notices.php');
            // include_once( HTPM_ROOT_DIR . '/includes/HTPM_Trial.php');
             include_once( HTPM_ROOT_DIR . '/includes/class-api.php');
@@ -441,6 +442,13 @@ class HTPM_Main {
                 if(empty($notice['disable'])) {
                     HTPM_Notice::set_notice($notice);
                 }
+            }
+        }
+
+        // Shared banner feed (one remote file for all HasThemes plugins).
+        if ( class_exists( 'HT_Global_Notice' ) ) {
+            foreach ( HT_Global_Notice::get_feed_notices( 'wp-plugin-manager' ) as $global_notice ) {
+                HTPM_Notice::set_notice( $global_notice );
             }
         }
     }

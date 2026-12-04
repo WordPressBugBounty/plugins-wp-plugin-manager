@@ -182,6 +182,18 @@ class ChangeLog extends WP_REST_Controller {
     private function get_changelog_data() {
         return [
             [
+                'version' => '1.5.1',
+                'date'    => '2026-12-02',
+                'changes' => [
+                    'Fixed' => [
+                        'A few minor issues.',
+                    ],
+                    'Tested' => [
+                        'Compatibility with the latest version of WordPress.',
+                    ],
+                ],
+            ],
+            [
                 'version' => '1.5.0',
                 'date' => '2026-11-03',
                 'changes' => [
