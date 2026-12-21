@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WP Plugin Manager\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-03 09:12+0000\n"
+"POT-Creation-Date: 2026-12-21 06:17+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: \n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Loco https://localise.biz/\n"
-"X-Loco-Version: 2.8.9; wp-7.1.4; php-8.4.18\n"
+"X-Loco-Version: 2.8.11; wp-7.2; php-8.4.18\n"
 "X-Domain: wp-plugin-manager"
 
 #. 1: groups in use, 2: group limit
@@ -84,11 +84,11 @@ msgstr ""
 msgid "Activated"
 msgstr ""
 
-#: plugin-main.php:262
+#: plugin-main.php:263
 msgid "Activating.."
 msgstr ""
 
-#: plugin-main.php:263
+#: plugin-main.php:264
 msgid "Active"
 msgstr ""
 
@@ -154,7 +154,7 @@ msgstr ""
 msgid "All Devices"
 msgstr ""
 
-#: plugin-main.php:251
+#: plugin-main.php:252
 msgid "All Items have been Loaded"
 msgstr ""
 
@@ -211,11 +211,11 @@ msgstr ""
 msgid "Blog"
 msgstr ""
 
-#: plugin-main.php:258
+#: plugin-main.php:259
 msgid "Buy Now"
 msgstr ""
 
-#: plugin-main.php:266
+#: plugin-main.php:267
 msgid "BUY PRO"
 msgstr ""
 
@@ -388,7 +388,7 @@ msgstr ""
 msgid "Display Settings"
 msgstr ""
 
-#: plugin-main.php:276 includes/api/admin-settings.php:48
+#: plugin-main.php:277 includes/api/admin-settings.php:48
 #: includes/templates/dashboard-widget.php:97
 msgid "Documentation"
 msgstr ""
@@ -624,7 +624,7 @@ msgstr ""
 msgid "https://hasthemes.com/plugins/"
 msgstr ""
 
-#: plugin-main.php:411
+#: plugin-main.php:412
 msgid "I already did"
 msgstr ""
 
@@ -647,19 +647,19 @@ msgid ""
 "If you wish to select custom posts, please choose the custom post types below"
 msgstr ""
 
-#: plugin-main.php:257
+#: plugin-main.php:258
 msgid "Import"
 msgstr ""
 
-#: plugin-main.php:255
+#: plugin-main.php:256
 msgid "Import to Library"
 msgstr ""
 
-#: plugin-main.php:256
+#: plugin-main.php:257
 msgid "Import to Page"
 msgstr ""
 
-#: plugin-main.php:250
+#: plugin-main.php:251
 msgid "in this package"
 msgstr ""
 
@@ -678,7 +678,7 @@ msgstr ""
 msgid "Install Now"
 msgstr ""
 
-#: plugin-main.php:261
+#: plugin-main.php:262
 msgid "Installing.."
 msgstr ""
 
@@ -729,7 +729,7 @@ msgstr ""
 msgid "Marked as read successfully"
 msgstr ""
 
-#: plugin-main.php:410
+#: plugin-main.php:411
 msgid "Maybe Later"
 msgstr ""
 
@@ -745,7 +745,7 @@ msgstr ""
 msgid "More details"
 msgstr ""
 
-#: plugin-main.php:274
+#: plugin-main.php:275
 msgid "Need Help with Plugin Manager?"
 msgstr ""
 
@@ -791,7 +791,7 @@ msgid ""
 "selected post types."
 msgstr ""
 
-#: plugin-main.php:252
+#: plugin-main.php:253
 msgid "Nothing Found"
 msgstr ""
 
@@ -799,7 +799,7 @@ msgstr ""
 msgid "Number of Posts to Load"
 msgstr ""
 
-#: plugin-main.php:409
+#: plugin-main.php:410
 msgid "Ok, you deserve it!"
 msgstr ""
 
@@ -807,13 +807,13 @@ msgstr ""
 msgid "Others"
 msgstr ""
 
-#: plugin-main.php:275
+#: plugin-main.php:276
 msgid ""
 "Our comprehensive documentation provides detailed information on how to use "
 "Plugin Manager effectively to improve your websites performance."
 msgstr ""
 
-#: plugin-main.php:267 includes/plugin-options-page.php:113
+#: plugin-main.php:268 includes/plugin-options-page.php:113
 msgid ""
 "Our free version is great, but it doesn't have all our advanced features. "
 "The best way to unlock all of the features in our plugin is by purchasing "
@@ -898,7 +898,7 @@ msgstr ""
 msgid "Posts, Pages & Custom Post Types"
 msgstr ""
 
-#: plugin-main.php:260
+#: plugin-main.php:261
 msgid "Preview"
 msgstr ""
 
@@ -906,7 +906,7 @@ msgstr ""
 msgid "PRO"
 msgstr ""
 
-#: plugin-main.php:264
+#: plugin-main.php:265
 msgid "Pro"
 msgstr ""
 
@@ -1047,7 +1047,7 @@ msgstr ""
 msgid "Status: "
 msgstr ""
 
-#: plugin-main.php:278 includes/api/admin-settings.php:56
+#: plugin-main.php:279 includes/api/admin-settings.php:56
 #: includes/templates/dashboard-widget.php:103
 msgid "Support"
 msgstr ""
@@ -1089,7 +1089,7 @@ msgid ""
 "minutes & means a lot to us!"
 msgstr ""
 
-#: plugin-main.php:406
+#: plugin-main.php:407
 msgid "Thank you for choosing WP Plugin Manager to manage you plugins!"
 msgstr ""
 
@@ -1158,7 +1158,7 @@ msgstr ""
 msgid "Upgrade To PRO"
 msgstr ""
 
-#: plugin-main.php:308 plugin-main.php:309 includes/api/admin-settings.php:401
+#: plugin-main.php:309 plugin-main.php:310 includes/api/admin-settings.php:401
 msgid "Upgrade to Pro"
 msgstr ""
 
@@ -1196,7 +1196,7 @@ msgstr ""
 msgid "Version"
 msgstr ""
 
-#: plugin-main.php:277
+#: plugin-main.php:278
 msgid "Video Tutorial"
 msgstr ""
 
@@ -1231,7 +1231,7 @@ msgstr ""
 msgid "WooLentor"
 msgstr ""
 
-#: plugin-main.php:407
+#: plugin-main.php:408
 msgid ""
 "Would you mind doing us a huge favor by providing your feedback on WordPress?"
 " Your support helps us spread the word and greatly boosts our motivation."
